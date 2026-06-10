@@ -1,0 +1,51 @@
+.todo-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.todo-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--item);
+  color: var(--text-h);
+  padding: 10px 12px;
+}
+
+.todo-list span {
+  overflow-wrap: anywhere;
+}
+
+.todo-list button {
+  min-height: 34px;
+  flex: 0 0 auto;
+  background: var(--danger);
+  padding: 6px 10px;
+}
+
+.todo-list button:hover {
+  background: var(--danger-strong);
+}
+
+@media (max-width: 520px) {
+  .todo-form {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-list li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
